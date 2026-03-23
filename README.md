@@ -95,4 +95,4 @@ sequenceDiagram
 ---
 
 ### Credits
-Developed by Pranesh003
+Developed by Pranesh003.
